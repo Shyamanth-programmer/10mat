@@ -1,0 +1,14 @@
+{
+  "chapters": 14,
+  "lessons": 147,
+  "problems": 322,
+  "mcqs": 28,
+  "cbseOfficialURL": "https://cbseacademic.nic.in/SQP_CLASSX_2026-27.html",
+  "generated_templates": 42,
+  "generated_instances_checked": 4200,
+  "independent_boundary_checks": 84,
+  "interactive_labs": 14,
+  "reasoning_challenges": 28,
+  "revision_cards": 14,
+  "browser_visual_testing": "Not completed: local Chromium executable incomplete. Mocked DOM runtime and static checks passed."
+}
